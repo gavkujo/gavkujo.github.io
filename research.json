@@ -21,16 +21,5 @@
       "Three-week pilot: quiz accuracy rose from 54% to 75% and average session time from 12 to 34 minutes."
     ],
     "link": "https://visionlearning.garvsachdev.com"
-  },
-  {
-    "title": "BPE Transformer on AMD Kria KR260",
-    "org": "FPGA Acceleration Researcher, MLDA@EEE, NTU",
-    "date": "Nov 2025 – May 2026",
-    "pub": "",
-    "points": [
-      "Custom HLS kernels including INT8 multi-head attention with a hardware KV cache and 8 parallel matrix-vector cores with on-chip weights.",
-      "~6x end-to-end speedup over CPU; INT4 and sliding-window attention prototypes cut DSP usage by 43%."
-    ],
-    "link": "https://github.com/gavkujo/transformer-acceleration-on-fpga/tree/main/basic_charlm"
   }
 ]

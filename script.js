@@ -41,7 +41,6 @@ function renderProjects(items) {
       ${p.badge ? `<span class="project-badge">${esc(p.badge)}</span>` : ''}
       <p class="project-desc">${esc(p.description)}</p>
       <div class="project-tech">${chips(p.tech)}</div>
-      <a class="project-link" href="${esc(p.link)}" target="_blank" rel="noreferrer">Open Project</a>
     </article>`).join('');
 }
 

@@ -1,6 +1,70 @@
 {
-  "Deep Learning": ["Transformers", "CNNs", "RNNs / LSTMs", "Graph Neural Networks", "GANs", "Autoencoders", "U-Nets / TransUNet", "SAM", "Protein Language Models"],
-  "Research": ["Representation Learning", "Sequence Modelling", "Continual Learning", "Distribution Shift", "Experiment Design", "Ablation Studies", "Statistical Evaluation"],
-  "ML Engineering": ["PyTorch", "JAX", "PyTorch Geometric", "HuggingFace", "LightGBM", "AWS (Bedrock, Lambda, Fargate)", "Docker", "Model Deployment"],
-  "Systems": ["Python", "C / C++", "TypeScript", "VHDL / HLS", "FPGA Acceleration", "FreeRTOS / STM32"]
+  "Languages": [
+    "Python",
+    "C / C++",
+    "TypeScript / JavaScript",
+    "SQL",
+    "VHDL / Verilog",
+    "Solidity"
+  ],
+  "Deep Learning": [
+    "Transformers",
+    "CNNs",
+    "RNNs / LSTMs",
+    "GNNs (GCN, GAT)",
+    "GANs",
+    "Autoencoders",
+    "U-Nets / TransUNet",
+    "SAM",
+    "ESM-2",
+    "YOLOv8",
+    "LLMs / VLMs"
+  ],
+  "ML & Data": [
+    "PyTorch",
+    "PyTorch Geometric",
+    "LightGBM",
+    "sentence-transformers",
+    "Ollama",
+    "Matrix Factorisation",
+    "Time Series (SARIMAX)",
+    "Anomaly Detection",
+    "Drift Detection (KS, PSI, JS)"
+  ],
+  "Research Methods": [
+    "Experiment Design",
+    "Ablation Studies",
+    "Bootstrap CIs",
+    "Control Analyses",
+    "Systematic Review (PRISMA)"
+  ],
+  "Cloud & Infra": [
+    "AWS (CDK, Fargate, Lambda, SQS, DynamoDB, Bedrock)",
+    "Docker",
+    "Kubernetes",
+    "GitHub Actions",
+    "Restate"
+  ],
+  "Hardware & Embedded": [
+    "FPGA (Vitis HLS, Vivado, PYNQ)",
+    "STM32",
+    "FreeRTOS",
+    "Raspberry Pi",
+    "KLayout / GDSII"
+  ],
+  "Web & Apps": [
+    "React",
+    "Next.js",
+    "NestJS",
+    "FastAPI",
+    "Flask",
+    "Electron",
+    "Postgres / Prisma",
+    "MongoDB"
+  ],
+  "Certifications": [
+    "AWS Certified AI Practitioner",
+    "AWS Amazon Q Fundamentals",
+    "dbt Fundamentals"
+  ]
 }

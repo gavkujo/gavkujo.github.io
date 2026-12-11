@@ -3,49 +3,151 @@
     "title": "Adaptive Drift Intelligence",
     "badge": "1st place, Singtel x National AI Student Challenge 2026",
     "description": "Schema-agnostic pipeline for churn prediction under distribution shift. Per-feature drift diagnostics (KS, PSI, Wasserstein, JS with Benjamini-Hochberg correction) route each feature to a targeted mitigation, with drift-gated self-training on pseudo-labels. Raised AU-PRC from 0.723 to 0.893 under a fixed model and a 10-minute budget on up to 10M rows.",
-    "tech": ["Python", "LightGBM", "Distribution Shift", "Self-Training"],
-    "link": "https://github.com/gavkujo"
+    "tech": [
+      "Python",
+      "LightGBM",
+      "Distribution Shift",
+      "Self-Training"
+    ]
+  },
+  {
+    "title": "BPE Transformer on AMD Kria KR260",
+    "description": "Transformer language model split between the ARM core and FPGA fabric, with custom HLS kernels including INT8 multi-head attention with a hardware KV cache and 8 parallel matrix-vector cores. ~6x end-to-end speedup over CPU; INT4 and sliding-window attention prototypes cut DSP usage by 43%.",
+    "tech": [
+      "Vitis HLS",
+      "Vivado",
+      "PYNQ",
+      "C++",
+      "Python"
+    ]
   },
   {
     "title": "Hybrid Protein Secondary Structure Prediction",
     "description": "Hybrid architecture fusing Transformer encoders with dilated residual CNNs over ESM-2 (650M) embeddings and PSI-BLAST PSSMs, with joint Q3/Q8 heads, class-weighted loss and label smoothing. Q3 macro-F1 of 0.8707 on CB513.",
-    "tech": ["PyTorch", "ESM-2", "Transformers", "Dilated CNNs"],
-    "link": "https://github.com/gavkujo/Protein-Secondary-Structure-Prediction-PSSP-SC4001-Project"
+    "tech": [
+      "PyTorch",
+      "ESM-2",
+      "Transformers",
+      "Dilated CNNs"
+    ]
   },
   {
     "title": "Hardware Trojan Detection Using AI",
     "description": "Pre-silicon security tool that converts RTL into circuit graphs for a supervised GNN plus unsupervised anomaly detection, and parses GDSII layouts with KLayout for YOLOv8-based tamper localisation. Outputs per-module risk reports designed to slot into EDA workflows.",
-    "tech": ["PyTorch", "GNNs", "YOLOv8", "KLayout", "Docker"],
-    "link": "https://github.com/gavkujo/AI-Aided-Trojan-Detection-RTL-level"
+    "tech": [
+      "PyTorch",
+      "GNNs",
+      "YOLOv8",
+      "KLayout",
+      "Docker"
+    ]
   },
   {
     "title": "Drug-Target Affinity via Collaborative Filtering",
     "description": "Biased matrix factorisation on DAVIS and KIBA using interaction data alone. Test MSE within 1.5% of DeepDTA on DAVIS, and 45 to 50% better than the strongest non-collaborative baseline, with stratified error analysis and bit-identical reproducibility.",
-    "tech": ["Python", "Matrix Factorisation", "SGD", "Evaluation"],
-    "link": "https://github.com/gavkujo"
+    "tech": [
+      "Python",
+      "Matrix Factorisation",
+      "SGD",
+      "Evaluation"
+    ]
   },
   {
     "title": "Node Classification with GCNs and GATs",
     "description": "GCN vs GAT on Cora (~81% accuracy) and Twitch ENGB. Diagnosed the Twitch plateau via edge homophily and a feature-only baseline, isolating the dataset as the limit, and quantified over-smoothing and the cost of attention across ablations.",
-    "tech": ["PyTorch Geometric", "GCN", "GAT", "Ablations"],
-    "link": "https://github.com/gavkujo"
+    "tech": [
+      "PyTorch Geometric",
+      "GCN",
+      "GAT",
+      "Ablations"
+    ]
+  },
+  {
+    "title": "Serverless Hackathon Grading Platform",
+    "description": "Grading platform for Deep Learning Week 2026 (1000+ participants): automated submission ingestion with GitHub repo analysis, video transcription, document OCR and LLM summarisation, presenting graders with AI-generated summaries and coherence checks on auto-scaling serverless infrastructure.",
+    "tech": [
+      "AWS Lambda",
+      "API Gateway",
+      "SQS",
+      "DynamoDB",
+      "Bedrock",
+      "React"
+    ]
   },
   {
     "title": "Autonomous Robot Car (MDP)",
-    "description": "STM32 FreeRTOS firmware with priority-scheduled tasks and a queue/semaphore pipeline from UART to motors, plus a Raspberry Pi multiprocess orchestration layer with ACK-gated sequencing and API-based image recognition.",
-    "tech": ["C", "FreeRTOS", "STM32", "Python", "Raspberry Pi"],
-    "link": "https://github.com/gavkujo/MDP-26S1"
+    "description": "STM32 FreeRTOS firmware with priority-scheduled tasks and a queue/semaphore pipeline from UART to motors, plus a Raspberry Pi multiprocess orchestration layer with ACK-gated sequencing, API-based image recognition and automatic Bluetooth recovery.",
+    "tech": [
+      "C",
+      "FreeRTOS",
+      "STM32",
+      "Python",
+      "Raspberry Pi"
+    ]
   },
   {
     "title": "Dutch Auction dApp",
     "description": "Ethereum Dutch auctions with uniform clearing-price settlement, a per-auction factory pattern, wei-exact refunds and permissionless finalisation. React + viem frontend, 30-test Foundry suite and a live Sepolia deployment.",
-    "tech": ["Solidity", "Foundry", "React", "TypeScript"],
-    "link": "https://github.com/gavkujo"
+    "tech": [
+      "Solidity",
+      "OpenZeppelin",
+      "Foundry",
+      "React",
+      "TypeScript"
+    ]
+  },
+  {
+    "title": "StockSight",
+    "description": "Inventory management and sales forecasting platform using SARIMAX with SingStat industry health coefficients as exogenous variables, and MiniLM embeddings to map each product to its economic sector.",
+    "tech": [
+      "React",
+      "TypeScript",
+      "Flask",
+      "MongoDB",
+      "SARIMAX"
+    ]
   },
   {
     "title": "Local LLM Portfolio Agent",
-    "description": "Fully local agent on Ollama (Qwen2.5 7B) with tool access to a SQLite ledger and a markdown knowledge base, backed by a scraping and signal engine and an Electron desktop app.",
-    "tech": ["Ollama", "FastAPI", "Electron", "SQLite"],
-    "link": "https://github.com/gavkujo"
+    "description": "Fully local agent on Ollama (Qwen2.5 7B) with tool access to a SQLite ledger and a markdown knowledge base, backed by a multi-marketplace pricing engine with EMA and momentum signals, packaged as an Electron desktop app.",
+    "tech": [
+      "Ollama",
+      "FastAPI",
+      "Electron",
+      "React",
+      "SQLite"
+    ]
+  },
+  {
+    "title": "Discord-Steam Presence Bridge",
+    "description": "Python daemon that mirrors Steam activity to Discord rich presence using Discord's own application IDs, with cached lookups, reconnection and backoff, packaged as a macOS launcher with launchd auto-start.",
+    "tech": [
+      "Python",
+      "Discord RPC",
+      "Steam Web API",
+      "macOS"
+    ]
+  },
+  {
+    "title": "Personal Portfolio Site",
+    "description": "Cursor-driven spatial portfolio where elements respond to proximity, with stable magnetic-pull physics, direction-aware page transitions and a static S3 deployment via GitHub Actions.",
+    "tech": [
+      "Next.js",
+      "React",
+      "GSAP",
+      "Framer Motion",
+      "AWS S3"
+    ]
+  },
+  {
+    "title": "kujolabs",
+    "description": "Full-stack site and custom CMS for an R&D venture, with role-based access enforced at three layers, a draft-review-publish editorial workflow and a token-based design system.",
+    "tech": [
+      "Next.js",
+      "TypeScript",
+      "Prisma",
+      "Postgres",
+      "Auth.js"
+    ]
   }
 ]
