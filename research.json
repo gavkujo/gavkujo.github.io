@@ -1,0 +1,36 @@
+[
+  {
+    "title": "Emergent Individuality in Recurrent Networks",
+    "org": "Final Year Project, Deep NeuroCognition Lab, NTU",
+    "date": "Aug 2026 – Present",
+    "pub": "arXiv preprint",
+    "points": [
+      "Studying whether training history produces stable, measurable differences in how recurrent networks learn, using leaky-integrator RNNs with a Hebbian sleep consolidation phase.",
+      "Identically initialised networks develop distinct idle-state dynamics, linearly decodable at 1.000 accuracy across 20 tasks (chance 0.05); task order alone produces 91% of the divergence caused by entirely different tasks.",
+      "Results reported across 30 seeds with bootstrap 95% CIs, shuffle and cross-seed controls."
+    ],
+    "link": "https://github.com/gavkujo/emergent-individuality-rnn"
+  },
+  {
+    "title": "AI-Driven Self-Regulated Learning",
+    "org": "URECA Undergraduate Research Programme, NTU",
+    "date": "Sep 2024 – Jun 2025",
+    "pub": "First author, AI Enhanced Learning (AACE), Vol. 2, No. 3, 2026",
+    "points": [
+      "Designed and deployed an LLM-powered SRL platform on AWS through three iterations, grounded in Zimmerman's and Pintrich's frameworks.",
+      "Three-week pilot: quiz accuracy rose from 54% to 75% and average session time from 12 to 34 minutes."
+    ],
+    "link": "https://visionlearning.garvsachdev.com"
+  },
+  {
+    "title": "BPE Transformer on AMD Kria KR260",
+    "org": "FPGA Acceleration Researcher, MLDA@EEE, NTU",
+    "date": "Nov 2025 – May 2026",
+    "pub": "",
+    "points": [
+      "Custom HLS kernels including INT8 multi-head attention with a hardware KV cache and 8 parallel matrix-vector cores with on-chip weights.",
+      "~6x end-to-end speedup over CPU; INT4 and sliding-window attention prototypes cut DSP usage by 43%."
+    ],
+    "link": "https://github.com/gavkujo/transformer-acceleration-on-fpga/tree/main/basic_charlm"
+  }
+]

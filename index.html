@@ -3,74 +3,153 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Garv Sachdev</title>
+  <title>Garv Sachdev | AI/ML Engineering &amp; Research</title>
+  <meta name="description" content="Garv Sachdev, AI/ML engineer and researcher. Computer Engineering at NTU Singapore." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261211">
   <link rel="icon" href="favicon.ico">
 </head>
 <body>
+  <div class="fx-grid" aria-hidden="true"></div>
+
   <header>
     <nav>
-      <a href="#" class="logo">Garv Sachdev</a>
+      <a href="#" class="logo"><span class="logo-name">GARV SACHDEV</span><span class="logo-handle">// gavkujo</span></a>
       <ul>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li><button id="theme-toggle" aria-label="Toggle theme">Theme</button></li>
       </ul>
+      <div class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
     </nav>
   </header>
 
   <main class="layout">
-    <aside class="left-panel">
-      <img src="profile.jpg" alt="Profile photo" class="profile-photo" />
-      <p class="greeting">Image: ICUR Conference 2025</p>
-      <h1>Garv Sachdev</h1>
-      <h2>B.Engg (Hons) Computer Engineering & Data Analysis @ NTU, Singapore</h2>
+    <aside class="left-panel hud">
+      <span class="node tl"></span><span class="node tr"></span><span class="node bl"></span><span class="node br"></span>
+
+      <figure class="photo">
+        <img src="assets/profile.webp" alt="Garv Sachdev presenting at ICUR 2025" class="photo-real" />
+        <img src="assets/profile-duotone.webp" alt="" aria-hidden="true" class="photo-duo" />
+        <span class="photo-scan" aria-hidden="true"></span>
+        <figcaption>IMG // ICUR 2025</figcaption>
+      </figure>
+
+      <h1 class="glitch" data-text="Garv Sachdev">Garv Sachdev</h1>
+      <h2>B.Eng (Hons) Computer Engineering, Second Major in Data Analytics &middot; NTU Singapore</h2>
       <p class="hero-description">
-        I'm interested in AI and machine learning, how humans interact with intelligent systems, and how software meets hardware. I like understanding things from first principles and then shipping them into the world.
+        AI/ML engineer and researcher. I work across deep learning architectures, representation learning, and graph and sequence models, and I like taking ideas from first principles all the way to production systems.
       </p>
+
       <div class="hero-actions">
         <a href="#projects" class="btn primary">View Projects</a>
-        <a href="resume.pdf" class="btn secondary" download>Master Resume 2026 Q1</a>
+        <a href="resume.pdf" class="btn secondary" download>Master Resume 2026 Q4</a>
       </div>
+
+      <div class="device" aria-label="Status">
+        <img src="assets/02-handheld.webp" alt="" aria-hidden="true" />
+        <div class="device-screen">
+          <div class="row"><span class="k">&gt;</span><span class="v">Singapore</span></div>
+          <div class="row"><span class="k">&gt;</span><span class="v ok"><b class="dot"></b>Open to roles</span></div>
+          <div class="row"><span class="k">&gt;</span><span class="v">CCDS, NTU (Yr 4)</span></div>
+          <div class="row"><span class="k">&gt;</span><span class="v">Deep NeuroCognition Lab</span></div>
+        </div>
+      </div>
+
       <div class="socials">
-        <a href="https://github.com/gavkujo" target="_blank" aria-label="GitHub">GitHub</a>
-        <a href="https://linkedin.com/in/garv-sachdev-838287227/" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://github.com/gavkujo" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/garv-sachdev" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="mailto:sachdev.garv@gmail.com">Email</a>
       </div>
     </aside>
 
     <div class="right-panel">
-      <section id="projects" class="panel">
-        <div class="section-heading">
-          <h2>Highlighted Projects</h2>
-          <div class="line"></div>
+      <section class="hero-view hud" aria-label="Visual">
+        <span class="node tl"></span><span class="node tr"></span><span class="node bl"></span><span class="node br"></span>
+        <div class="layer city"></div>
+        <div class="layer grid"></div>
+        <div class="layer streaks"></div>
+        <div class="layer ripples"></div>
+        <img class="halo" src="assets/07-halo.png" alt="" aria-hidden="true" />
+        <img class="globe" src="assets/globe.svg" alt="" aria-hidden="true" />
+        <div class="crt">
+          <img src="assets/01-crt.png" alt="" aria-hidden="true" />
+          <div class="crt-leds"><i class="on"></i><i></i><i></i><i></i><b></b></div>
+        </div>
+        <span class="hud-label tl">SYS.VIEW // 01</span>
+        <span class="hud-label bl">AI/ML ENGINEERING + RESEARCH</span>
+        <span class="hud-label br">1.3483N 103.6831E</span>
+        <span class="brackets" aria-hidden="true"></span>
+      </section>
+
+      <section id="research" class="panel hud with-ascii">
+        <span class="node tl"></span><span class="node tr"></span><span class="node bl"></span><span class="node br"></span>
+        <div class="section-heading"><span class="idx">01</span><h2>Research &amp; Publications</h2><div class="line"></div></div>
+        <div id="research-list" class="stack"></div>
+        <div class="honours">
+          <div><span class="tag red">1st</span>Singtel x National AI Student Challenge 2026, National Winner</div>
+          <div><span class="tag">PUB</span>AI Enhanced Learning (AACE), Vol. 2, No. 3, 2026, First Author</div>
+          <div><span class="tag">CERT</span>AWS Certified AI Practitioner</div>
+        </div>
+      </section>
+
+      <section id="experience" class="panel hud with-side">
+        <span class="node tl"></span><span class="node tr"></span><span class="node bl"></span><span class="node br"></span>
+        <div class="side-art street" aria-hidden="true"></div>
+        <div class="side-body">
+          <div class="section-heading"><span class="idx">02</span><h2>Experience</h2><div class="line"></div></div>
+          <div id="experience-list" class="timeline"></div>
+        </div>
+      </section>
+
+      <section id="projects" class="panel hud">
+        <span class="node tl"></span><span class="node tr"></span><span class="node bl"></span><span class="node br"></span>
+        <div class="section-heading banner">
+          <span class="idx">03</span><h2>Selected Projects</h2><div class="line"></div>
+          <div class="banner-art" aria-hidden="true"></div>
         </div>
         <div id="projects-list" class="projects-grid"></div>
       </section>
 
-      <section id="skills" class="panel">
-        <div class="section-heading">
-          <h2>Highlighted Skills</h2>
-          <div class="line"></div>
+      <section id="skills" class="panel hud with-side right">
+        <span class="node tl"></span><span class="node tr"></span><span class="node bl"></span><span class="node br"></span>
+        <div class="side-body">
+          <div class="section-heading"><span class="idx">04</span><h2>Skills</h2><div class="line"></div></div>
+          <div id="skills-list" class="skills-groups"></div>
         </div>
-        <div id="skills-list" class="skills-grid"></div>
+        <div class="side-art face" aria-hidden="true"></div>
       </section>
 
-      <section id="contact" class="panel contact-section">
-        <h2 class="contact-title">Contact</h2>
-        <p class="contact-desc">Open to freelance research and engineering roles. If you have an idea, let’s build it.</p>
-        <a href="mailto:sachdev.garv@gmail.com" class="btn primary contact-btn">sachdev.garv@gmail.com</a>
+      <section id="contact" class="panel hud contact-section">
+        <span class="node tl"></span><span class="node tr"></span><span class="node bl"></span><span class="node br"></span>
+        <div class="contact-copy">
+          <div class="section-heading"><span class="idx">05</span><h2>Contact</h2><div class="line"></div></div>
+          <p class="contact-desc">Open to research and ML engineering roles, collaborations and interesting problems. The fastest way to reach me is email.</p>
+          <a href="mailto:sachdev.garv@gmail.com" class="btn primary">sachdev.garv@gmail.com</a>
+        </div>
+        <a class="terminal" href="mailto:sachdev.garv@gmail.com" aria-label="Email Garv">
+          <img src="assets/03-terminal.png" alt="" aria-hidden="true" />
+          <span class="terminal-screen">
+            <span>&gt; open channel</span>
+            <span>&gt; sachdev.garv</span>
+            <span>&nbsp;&nbsp;@gmail.com</span>
+            <span class="red">&gt; awaiting input<b class="cursor"></b></span>
+          </span>
+        </a>
       </section>
     </div>
   </main>
 
   <footer>
     <p>&copy; 2026 Garv Sachdev</p>
+    <p class="mono">garvsachdev.com // build 2026.12</p>
   </footer>
 
-  <script src="script.js?v=20260320"></script>
+  <div class="fx-scan" aria-hidden="true"></div>
+  <script src="script.js?v=20261211"></script>
 </body>
 </html>

@@ -1,0 +1,30 @@
+[
+  {
+    "role": "AI & Data Engineering Intern",
+    "org": "Keppel Ltd",
+    "date": "Jan 2026 – Jul 2026",
+    "summary": "Lead engineer on the Reader Engine, the knowledge layer of Keppel's enterprise AI platform, running in production behind multiple internal agents. Also shipped a deal-evaluation agent to production in the enterprise mobile app.",
+    "tech": ["AWS CDK", "Fargate", "SQS", "VLMs", "NestJS", "Kubernetes"]
+  },
+  {
+    "role": "AI Engineering Intern",
+    "org": "Boskalis",
+    "date": "May 2025 – Dec 2025",
+    "summary": "Led GeoChat, an offline geotechnical intelligence system that turns natural-language queries into reports, insights and maps without LLMs, running sub-second on CPU-only infrastructure on site.",
+    "tech": ["Transformers", "NLU", "SQL", "Geotechnical Analytics"]
+  },
+  {
+    "role": "Innovation Engineer Intern",
+    "org": "PSA International",
+    "date": "May 2024 – Aug 2024",
+    "summary": "Scoped and prototyped AI and cybersecurity solutions with four business units, shaping proposals for the KHP Innovation Awards.",
+    "tech": ["AI Prototyping", "Cybersecurity"]
+  },
+  {
+    "role": "Information Technology Intern",
+    "org": "Jawaharlal Nehru Port Authority",
+    "date": "May 2022 – Jun 2022",
+    "summary": "Built a forecasting model for port operational trends and reported findings to senior management.",
+    "tech": ["Forecasting", "Data Analysis"]
+  }
+]

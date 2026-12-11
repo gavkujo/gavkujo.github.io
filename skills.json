@@ -1,32 +1,6 @@
-[
-  "Python",
-  "C",
-  "C++",
-  "Verilog/HLS",
-  "PyTorch",
-  "HuggingFace Transformers",
-  "Transformer Architecture",
-  "CNNs",
-  "RNNs/LSTMs",
-  "Graph Neural Networks",
-  "Diffusion Models",
-  "GANs",
-  "Autoencoders",
-  "Reinforcement Learning",
-  "Edge AI",
-  "Hardware/Software Co-design",
-  "FPGA Development",
-  "Hardware Acceleration",
-  "INT8 Quantization",
-  "RTOS/Embedded Systems",
-  "STM32/FreeRTOS",
-  "Recurrent Networks",
-  "Knowledge Graphs",
-  "Semantic Retrieval",
-  "Medical Image Segmentation",
-  "Protein Structure Prediction",
-  "Continual Learning",
-  "Memory-Augmented Networks",
-  "Synaptic Plasticity Models",
-  "Dynamic Knowledge Modelling"
-]
+{
+  "Deep Learning": ["Transformers", "CNNs", "RNNs / LSTMs", "Graph Neural Networks", "GANs", "Autoencoders", "U-Nets / TransUNet", "SAM", "Protein Language Models"],
+  "Research": ["Representation Learning", "Sequence Modelling", "Continual Learning", "Distribution Shift", "Experiment Design", "Ablation Studies", "Statistical Evaluation"],
+  "ML Engineering": ["PyTorch", "JAX", "PyTorch Geometric", "HuggingFace", "LightGBM", "AWS (Bedrock, Lambda, Fargate)", "Docker", "Model Deployment"],
+  "Systems": ["Python", "C / C++", "TypeScript", "VHDL / HLS", "FPGA Acceleration", "FreeRTOS / STM32"]
+}
